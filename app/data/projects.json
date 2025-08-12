@@ -1,0 +1,58 @@
+[
+    {
+        "id": 1,
+        "title": "E-Commerce Platform",
+        "description": "A full-featured e-commerce website built with the MERN stack. It includes product Browse, a shopping cart, user authentication, and an admin panel for managing products and orders.",
+        "imageUrl": "https://placehold.co/600x400/334155/ffffff?text=E-Commerce",
+        "technologies": [
+            "React",
+            "Node.js",
+            "Express",
+            "MongoDB",
+            "Tailwind CSS"
+        ],
+        "liveLink": "#",
+        "githubLink": "#",
+        "gallery": [
+            "https://placehold.co/800x600/334155/ffffff?text=Product+Page",
+            "https://placehold.co/800x600/475569/ffffff?text=Cart",
+            "https://placehold.co/800x600/52525b/ffffff?text=Checkout"
+        ]
+    },
+    {
+        "id": 2,
+        "title": "Task Management App",
+        "description": "A collaborative task management tool inspired by Trello. Users can create boards, lists, and cards, drag-and-drop tasks to change their status, and assign tasks to team members.",
+        "imageUrl": "https://placehold.co/600x400/334155/ffffff?text=Task+Manager",
+        "technologies": [
+            "React",
+            "Firebase",
+            "React-dnd",
+            "Tailwind CSS"
+        ],
+        "liveLink": "#",
+        "githubLink": "#",
+        "gallery": [
+            "https://placehold.co/800x600/334155/ffffff?text=Board+View",
+            "https://placehold.co/800x600/475569/ffffff?text=Task+Details"
+        ]
+    },
+    {
+        "id": 3,
+        "title": "Personal Blog",
+        "description": "A clean and modern blog built with Next.js and Markdown. It features static site generation for performance, a dark mode toggle, and a simple, readable design.",
+        "imageUrl": "https://placehold.co/600x400/334155/ffffff?text=Blog",
+        "technologies": [
+            "Next.js",
+            "React",
+            "Markdown",
+            "Tailwind CSS"
+        ],
+        "liveLink": "#",
+        "githubLink": "#",
+        "gallery": [
+            "https://placehold.co/800x600/334155/ffffff?text=Homepage",
+            "https://placehold.co/800x600/475569/ffffff?text=Article"
+        ]
+    }
+]
